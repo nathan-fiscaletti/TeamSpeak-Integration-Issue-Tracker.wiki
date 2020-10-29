@@ -5,5 +5,5 @@
 
 * **Why am I getting an error that says `Call to undefined function IPS\ts3integration\TsAdmin\socket_create()`?**
 
-    You need to install the [Socket PHP Extension](http://www.php.net/manual/en/sockets.installation.php) to use this application.
+    You need to install the [Socket PHP Extension](http://www.php.net/manual/en/sockets.installation.php) to use this application. Detailed information on how to do so can be found [here](https://stackoverflow.com/a/1361937/1720829)
 
